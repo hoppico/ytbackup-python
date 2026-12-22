@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+.vscode/
+.idea/
+
+# videos and sidecar files made while trying things out
+*.mp4
+*.webm
+*.meta.json
+*.part

@@ -1,0 +1,5 @@
+numpy>=1.24
+customtkinter>=5.2
+pillow>=9.5
+imageio-ffmpeg>=0.4.9                           # brings its own ffmpeg
+cryptography>=41 ; sys_platform != "win32"      # passwords; Windows has AES built in
